@@ -1,0 +1,30 @@
+Solana Daily Recap, X thread, Wednesday 09 December 2026
+One post per block. Post in order.
+
+--- post 1 of 6 (207 characters) ---
+Solana Daily Recap, Wednesday 09 December 2026.
+
+SOL closed the day at $62.59, up 6.19% in 24 hours, with $3.40B traded. Its market value is $37.18B. The full day, in plain English, follows. Data: CoinGecko.
+
+--- post 2 of 6 (131 characters) ---
+Across the 86 largest non-stablecoin tokens on Solana, 76 rose today and 10 fell. Combined market value $81.04B, 24h volume $6.75B.
+
+--- post 3 of 6 (120 characters) ---
+Biggest risers on Solana today:
+
+Ethena (ENA) +15.01%
+MicroStrategy xStock (MSTRX) +11.54%
+Circle xStock (CRCLX) +10.76%
+
+--- post 4 of 6 (99 characters) ---
+Biggest fallers on Solana today:
+
+Starknet (STRK) -14.22%
+dogwifhat (WIF) -4.15%
+Zama (ZAMA) -3.79%
+
+--- post 5 of 6 (205 characters) ---
+Solana ecosystem names in CoinGecko's trending searches: Starknet (STRK), Pudgy Penguins (PENGU), Solana (SOL). Busiest trending pool on Solana: SPCX / USDC on raydium-clmm, $4.15M traded in 24h, up 4.53%.
+
+--- post 6 of 6 (201 characters) ---
+The wider market: all of crypto is worth $1.84T, up 3.26% in 24 hours, and Bitcoin is 55.3% of it. That is the day. The full recap page, with every table, is linked below. Figures only, no predictions.
